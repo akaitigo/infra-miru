@@ -10,7 +10,7 @@ require (
 	k8s.io/api v0.38.0
 	k8s.io/apimachinery v0.38.0
 	k8s.io/client-go v0.38.0
-	k8s.io/metrics v0.37.4
+	k8s.io/metrics v0.38.0
 )
 
 require (
